@@ -1,0 +1,139 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "89e826a8-b7b4-4ab9-abca-0a65ff560cbd",
+  "location" : "/Users/athens/Documents/Lab13/iceberg_warehouse/healthcare/patients",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1776499320855,
+  "last-column-id" : 15,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "Name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "Age",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 3,
+      "name" : "Gender",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "Blood Type",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "Medical Condition",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "Date of Admission",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 7,
+      "name" : "Doctor",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "Hospital",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "Insurance Provider",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "Billing Amount",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 11,
+      "name" : "Room Number",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 12,
+      "name" : "Admission Type",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 13,
+      "name" : "Discharge Date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 14,
+      "name" : "Medication",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 15,
+      "name" : "Test Results",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "athens",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 1232508664895272623,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 1232508664895272623,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 1232508664895272623,
+    "timestamp-ms" : 1776499320855,
+    "summary" : {
+      "operation" : "overwrite",
+      "spark.app.id" : "local-1776499316429",
+      "added-data-files" : "3",
+      "added-records" : "55499",
+      "added-files-size" : "2061492",
+      "changed-partition-count" : "1",
+      "total-records" : "55499",
+      "total-files-size" : "2061492",
+      "total-data-files" : "3",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/Users/athens/Documents/Lab13/iceberg_warehouse/healthcare/patients/metadata/snap-1232508664895272623-1-e984c220-3a18-48c8-be99-4746860d724b.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1776499320855,
+    "snapshot-id" : 1232508664895272623
+  } ],
+  "metadata-log" : [ ]
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Data files (large)
+*.csv
+healthcare_dataset.parquet/
+
+# Spark / Hadoop metadata (not needed for source control)
+# แต่เก็บ iceberg_warehouse ไว้เพื่อแสดงโครงสร้าง Iceberg
+
+# JARs (ขนาดใหญ่เกิน 100MB GitHub limit)
+jars/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.idea/
+.vscode/
